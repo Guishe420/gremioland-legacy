@@ -511,6 +511,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .card{transition:transform .25s ease,border-color .25s ease;}
 .card:hover{transform:translateY(-4px);border-color:var(--border-strong);}
 .hero-sub{max-width:760px;margin-left:auto;margin-right:auto;}
+
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:860px;margin:28px auto 0;}
+.hero-stat{border:1px solid var(--border-soft);background:rgba(11,9,6,.55);padding:14px 10px;text-align:center;}
+.hero-stat strong{display:block;font-family:var(--heading);color:var(--gold-bright);font-size:20px;letter-spacing:.04em;}
+.hero-stat span{color:var(--ink-soft);font-size:15px;}
+@media(max-width:760px){.hero-stats{grid-template-columns:repeat(2,1fr);}}
 </style>
 </head>
 <body>
@@ -682,6 +688,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
           <a class="btn btn-ghost" href="#unirte">Cómo entrar</a>
         </div>
 
+        <div class="hero-stats" aria-label="Datos de GremioLand">
+          <div class="hero-stat"><strong>3 mapas</strong><span>Valguero · Genesis 1 · Dragontopia</span></div>
+          <div class="hero-stat"><strong>Sin wipes</strong><span>Proyecto a largo plazo</span></div>
+          <div class="hero-stat"><strong>RPG vivo</strong><span>Misiones, lore y mazmorras</span></div>
+          <div class="hero-stat"><strong>Comunidad</strong><span>Sin toxicidad, buenas vibras</span></div>
+        </div>
         <p class="scroll-cue"><span class="line" aria-hidden="true"></span> Desliza para descubrir</p>
       </div>
     </div>
